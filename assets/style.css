@@ -108,3 +108,4 @@ blockquote{font:500 19px/1.45 Fredoka,sans-serif;color:var(--gd)}
 .all.alt{background:#fff;color:var(--gd);box-shadow:0 0 0 2px var(--gl);margin:22px 0 12px}
 .txt .wrap .all.alt+.all{margin-top:0}
 @media(max-width:380px){.duo{grid-template-columns:1fr}}
+.wide>.duo,.wide>.rnd,.wide>.how{max-width:760px;margin-left:auto;margin-right:auto}
