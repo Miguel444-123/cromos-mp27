@@ -167,3 +167,9 @@ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
  .gospel p{font-size:17px}
 }
 @media(max-width:350px){.intro h1{font-size:58px}.how span{display:none}}
+.top.c{justify-content:center}
+body{padding-bottom:calc(54px + env(safe-area-inset-bottom))}
+.tabbar{padding:3px 8px calc(3px + env(safe-area-inset-bottom))}
+.tabbar a{min-height:46px;gap:1px;font-size:10.5px;border-radius:12px}
+.tabbar svg{width:20px;height:20px}
+@media(min-width:900px){body{padding-bottom:0}.tabbar{padding:4px}}
