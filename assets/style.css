@@ -87,3 +87,24 @@ blockquote{font:500 19px/1.45 Fredoka,sans-serif;color:var(--gd)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 .tags{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:12px}.tags a{font:500 13px Fredoka,sans-serif;color:var(--gd);text-decoration:none;background:#fff;box-shadow:0 0 0 1.5px var(--gx);padding:4px 12px;border-radius:99px}
 .chip em{font-style:normal;font-weight:500;font-size:12px;margin-left:4px;padding:1px 7px;border-radius:99px;background:var(--gx);color:var(--gd)}.chip.on em{background:rgba(255,255,255,.22);color:#fff}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:-8px 0 14px}
+.duo a{display:block;text-decoration:none;background:#fff;border-radius:22px;padding:16px;box-shadow:0 12px 30px -22px rgba(40,70,60,.6);border-top:4px solid var(--g)}
+.duo a+a{border-top-color:var(--gold2)}
+.duo small{display:block;font:600 11px Fredoka,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+.duo b{display:block;font:600 19px/1.15 Fredoka,sans-serif;color:var(--gdd);margin:4px 0 6px}
+.duo span{display:block;font-size:14px;line-height:1.35;color:var(--gd);font-style:italic}
+.rnd{display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font:600 17px Fredoka,sans-serif;color:#5e420e;background:linear-gradient(135deg,var(--gold1),#e0a944);padding:14px;border-radius:99px;box-shadow:0 10px 24px -12px rgba(150,100,20,.8);margin:0 0 30px;transition:transform .15s}
+.rnd:active{transform:scale(.97)}
+.rnd svg{width:22px;height:22px;fill:none;stroke:#5e420e;stroke-width:2}.rnd svg circle{fill:#5e420e;stroke:none}
+.ficha .rnd{margin:12px 0 0}
+.pray{display:block;text-align:center;margin-top:18px;font:600 15px Fredoka,sans-serif;color:var(--gd)}
+.how{margin-top:0}
+.small{padding-bottom:70px}.small .intro{padding-top:20px}.small .intro h1{font-size:clamp(36px,10vw,54px);margin:6px 0 0}
+.read{display:block;padding:26px 22px;margin-top:-10px}
+.prayer p{font:500 19px/1.55 Fredoka,sans-serif;color:var(--gdd);text-align:center}
+.prayer p:last-child{margin-top:14px;font-weight:700;color:var(--g)}
+.gospel p{font-size:18px;line-height:1.7;margin-bottom:12px}.gospel sup{font:700 12px Fredoka,sans-serif;color:var(--g);margin-right:4px}
+.motto{font:600 22px Fredoka,sans-serif;color:var(--gd);text-align:center;margin-top:18px}
+.all.alt{background:#fff;color:var(--gd);box-shadow:0 0 0 2px var(--gl);margin:22px 0 12px}
+.txt .wrap .all.alt+.all{margin-top:0}
+@media(max-width:380px){.duo{grid-template-columns:1fr}}
