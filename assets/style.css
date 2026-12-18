@@ -86,3 +86,4 @@ blockquote{font:500 19px/1.45 Fredoka,sans-serif;color:var(--gd)}
 @media(min-width:900px){.how ol{grid-template-columns:repeat(3,1fr)}.how li{flex-direction:column;text-align:center}.how b{min-width:0}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 .tags{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:12px}.tags a{font:500 13px Fredoka,sans-serif;color:var(--gd);text-decoration:none;background:#fff;box-shadow:0 0 0 1.5px var(--gx);padding:4px 12px;border-radius:99px}
+.chip em{font-style:normal;font-weight:500;font-size:12px;margin-left:4px;padding:1px 7px;border-radius:99px;background:var(--gx);color:var(--gd)}.chip.on em{background:rgba(255,255,255,.22);color:#fff}
