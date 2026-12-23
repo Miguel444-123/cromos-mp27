@@ -177,3 +177,5 @@ body{padding-bottom:calc(54px + env(safe-area-inset-bottom))}
 @media(max-width:600px){.box>div:last-child>*:not(h2){margin-top:8px}.soon{grid-template-columns:36px 1fr auto;padding:14px 16px}.soon .later{grid-column:3!important;margin:0!important}}
 .tabbar.t5{grid-template-columns:repeat(5,1fr)}
 @media(min-width:900px){.tabbar{bottom:0;border-bottom:0;border-radius:20px 20px 0 0;box-shadow:0 -8px 28px -18px rgba(40,70,60,.45)}.tabbar.t5{width:500px}.foot{padding-bottom:80px}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.duo a{position:relative}.duo a:after{content:"›";position:absolute;right:14px;top:12px;font:600 22px Fredoka,sans-serif;color:var(--gl)}
